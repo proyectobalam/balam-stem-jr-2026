@@ -1,0 +1,11 @@
+# Basura del sistema operativo
+.DS_Store
+desktop.ini
+Thumbs.db
+ehthumbs.db
+$RECYCLE.BIN/
+
+# Archivos temporales
+*~
+*.bak
+*.tmp
